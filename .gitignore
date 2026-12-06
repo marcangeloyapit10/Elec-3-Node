@@ -1,13 +1,17 @@
-# Node dependencies
+
+# Node.js dependencies
 node_modules/
 
-# macOS
-.DS_Store
+# Logs
+*.log
+npm-debug.log*
 
 # Environment files
 .env
-.env.*
 
-# Logs
-npm-debug.log*
+# macOS files
+.DS_Store
 
+# Temporary files
+*~
+.~*
